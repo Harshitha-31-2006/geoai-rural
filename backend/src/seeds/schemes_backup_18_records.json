@@ -1,0 +1,618 @@
+[
+  {
+    "eligibilityRules": {
+      "minAge": 18,
+      "gender": "any",
+      "occupation": [
+        "Farmer",
+        "Agricultural Labourer"
+      ],
+      "incomeLimit": 500000,
+      "otherCriteria": "Must be a cultivating farmer or tenant farmer holding CCRC card in Andhra Pradesh.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee25d",
+    "name": "YSR Rythu Bharosa - PM KISAN",
+    "description": "Comprehensive agricultural investment support scheme providing direct financial assistance of ₹13,500 per annum to all landholding farmer families and eligible tenant farmers across Andhra Pradesh.",
+    "category": "Agriculture",
+    "state": "Andhra Pradesh",
+    "benefits": "₹13,500 per farmer family per year disbursed in three tranches (May ₹7,500, October ₹4,000, and January ₹2,000) directly through DBT into bank accounts.",
+    "documents": [
+      "Aadhaar Card",
+      "Pattadar Passbook / Webland RoR-1B Records",
+      "Crop Cultivator Rights Card (CCRC) for Tenant Farmers",
+      "Bank Account Passbook (Aadhaar linked)"
+    ],
+    "applicationInfo": "Apply at the nearest Rythu Bharosa Kendram (RBK) or Village Secretariat. Land verification is executed through the e-Crop (e-Panta) digital registry.",
+    "officialSource": "https://ysrrythubharosa.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.658Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 0,
+      "gender": "any",
+      "occupation": [
+        "Farmer",
+        "Agricultural Labourer",
+        "Rural Artisan",
+        "Self-Employed / Small Business",
+        "Daily Wage Worker",
+        "Student",
+        "Homemaker",
+        "Private Employee",
+        "Unemployed",
+        "Other"
+      ],
+      "incomeLimit": 500000,
+      "otherCriteria": "Resident family of Andhra Pradesh possessing Dr. YSR Rice Card / BPL card.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee260",
+    "name": "Dr. YSR Aarogyasri Health Scheme",
+    "description": "Universal health protection initiative offering cashless medical and surgical treatment for 3,255 listed procedures to all Below Poverty Line (BPL) and low-income families in Andhra Pradesh.",
+    "category": "Healthcare",
+    "state": "Andhra Pradesh",
+    "benefits": "Cashless inpatient medical and surgical hospitalization up to ₹25,00,000 per family per year at over 2,000 empanelled government and corporate network hospitals, plus Aarogya Aasara post-op wage allowance.",
+    "documents": [
+      "Dr. YSR Rice Card / Aarogyasri Card",
+      "Aadhaar Card of the patient and family head",
+      "Doctor referral slip or emergency admission slip"
+    ],
+    "applicationInfo": "Report to the Aarogya Mithra kiosk located at the entrance of any empanelled hospital or register via Village/Ward Secretariat.",
+    "officialSource": "https://aarogyasri.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.671Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 18,
+      "gender": "female",
+      "occupation": [
+        "Homemaker",
+        "Farmer",
+        "Agricultural Labourer",
+        "Daily Wage Worker",
+        "Rural Artisan",
+        "Self-Employed / Small Business",
+        "Unemployed",
+        "Other"
+      ],
+      "incomeLimit": 144000,
+      "otherCriteria": "Mother or guardian of a school-going child with at least 75% school attendance in Andhra Pradesh.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee263",
+    "name": "Jagananna Amma Vodi",
+    "description": "Pioneering educational incentive providing financial assistance directly to poor mothers or recognized guardians who send their children to recognized government or private schools from Class 1 to 12.",
+    "category": "Education",
+    "state": "Andhra Pradesh",
+    "benefits": "₹15,000 per academic year directly deposited into the mother's Aadhaar-seeded bank account to support educational needs, school bags, and learning supplies.",
+    "documents": [
+      "Aadhaar Card of Mother & Child",
+      "White Ration Card / Dr. YSR Rice Card",
+      "School Enrollment & 75% Attendance Certificate from Headmaster",
+      "Bank Account Passbook of Mother"
+    ],
+    "applicationInfo": "Beneficiary lists are compiled automatically by the School Education Department and displayed for social audit at Village/Ward Secretariats.",
+    "officialSource": "https://jaganannaammavodi.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.676Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 60,
+      "gender": "any",
+      "occupation": [
+        "Farmer",
+        "Agricultural Labourer",
+        "Rural Artisan",
+        "Daily Wage Worker",
+        "Homemaker",
+        "Unemployed",
+        "Other"
+      ],
+      "incomeLimit": 120000,
+      "otherCriteria": "Resident of Andhra Pradesh. Age limit is 60 years for Old Age Pension, while widow and disabled pensions have relaxed age criteria.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee266",
+    "name": "YSR Pension Kanuka",
+    "description": "Social welfare pension scheme ensuring monthly dignity allowance to senior citizens, widows, handloom weavers, toddy tappers, fishermen, traditional artisans, and persons with disabilities.",
+    "category": "Social Welfare",
+    "state": "Andhra Pradesh",
+    "benefits": "Monthly financial pension of ₹3,000 for Old Age and Widow beneficiaries, and ₹6,000 to ₹15,000 per month for persons with severe disabilities, delivered at doorstep on the 1st of every month.",
+    "documents": [
+      "Aadhaar Card",
+      "Age Proof (Birth Certificate / Voter ID / 10th Certificate)",
+      "Dr. YSR Rice Card / BPL Certificate",
+      "SADAREM Disability Certificate (for differently-abled applicants)",
+      "Bank Account Details"
+    ],
+    "applicationInfo": "Submit application at the local Village/Ward Secretariat. Verification is conducted by the Welfare Assistant and approved by the MPDO.",
+    "officialSource": "https://sspensions.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.682Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 45,
+      "maxAge": 60,
+      "gender": "female",
+      "occupation": [
+        "Homemaker",
+        "Self-Employed / Small Business",
+        "Agricultural Labourer",
+        "Rural Artisan",
+        "Daily Wage Worker",
+        "Unemployed"
+      ],
+      "incomeLimit": 144000,
+      "otherCriteria": "Female applicant between 45 and 60 years belonging to SC, ST, BC, or Minority communities.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee269",
+    "name": "YSR Cheyutha",
+    "description": "Dedicated economic empowerment scheme for women aged 45 to 60 years belonging to SC, ST, BC, and Minority communities to establish self-reliant micro-enterprises and sustainable animal husbandry units.",
+    "category": "Women Empowerment",
+    "state": "Andhra Pradesh",
+    "benefits": "₹18,750 per annum for four consecutive years (total ₹75,000) with direct enterprise linkage and technical training from Amul, ITC, HUL, and Reliance.",
+    "documents": [
+      "Aadhaar Card of Applicant",
+      "Integrated Caste Certificate (SC/ST/BC/Minority)",
+      "MeeSeva Income Certificate",
+      "Proof of Age (Voter ID / Birth Certificate)",
+      "Bank Account Passbook"
+    ],
+    "applicationInfo": "Register through the Welfare and Education Assistant (WEA) at your Village/Ward Secretariat during the annual Navasakam survey.",
+    "officialSource": "https://ysrcheyutha.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.686Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 18,
+      "gender": "female",
+      "occupation": [
+        "Homemaker",
+        "Self-Employed / Small Business",
+        "Agricultural Labourer",
+        "Rural Artisan",
+        "Daily Wage Worker"
+      ],
+      "incomeLimit": 180000,
+      "otherCriteria": "Active member of a recognized rural or urban Self Help Group (SHG / DWCRA) in Andhra Pradesh.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee26c",
+    "name": "YSR Aasara",
+    "description": "Flagship debt-relief scheme for rural and urban women Self-Help Groups (DWCRA) reimbursing their outstanding bank loan balances in four annual installments.",
+    "category": "Women Empowerment",
+    "state": "Andhra Pradesh",
+    "benefits": "Direct reimbursement of outstanding SHG bank loan amounts in four equal installments credited straight into individual members' personal savings bank accounts.",
+    "documents": [
+      "Aadhaar Card",
+      "SHG / DWCRA Membership Passbook",
+      "Bank Loan Account Confirmation Slip",
+      "Individual Savings Bank Account Passbook"
+    ],
+    "applicationInfo": "Verified on-ground by the Village Organization (VO) and SERP/MEPMA field functionaries across all mandals of Andhra Pradesh.",
+    "officialSource": "https://ysraasara.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.691Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 17,
+      "maxAge": 35,
+      "gender": "any",
+      "occupation": [
+        "Student"
+      ],
+      "incomeLimit": 250000,
+      "educationLevel": "Intermediate",
+      "otherCriteria": "Admitted under convenor quota in an accredited college with minimum 75% aggregate attendance.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee26f",
+    "name": "Jagananna Vidya Deevena (RTF)",
+    "description": "Total fee reimbursement scheme ensuring full fee coverage for underprivileged students pursuing Polytechnic, ITI, Degree, Engineering, Medicine, and Post-Graduate higher education courses.",
+    "category": "Education",
+    "state": "Andhra Pradesh",
+    "benefits": "100% complete tuition fee reimbursement deposited quarterly directly into the student's mother's bank account.",
+    "documents": [
+      "Student Aadhaar Card & Mother Aadhaar Card",
+      "MeeSeva Caste & Integrated Income Certificates",
+      "College Admission Allotment Order",
+      "Previous Academic Marks Memo",
+      "Attendance Certificate from Principal"
+    ],
+    "applicationInfo": "Apply online via the Jnanabhumi Portal (https://jnanabhumi.ap.gov.in) through the institution college login and biometric authentication.",
+    "officialSource": "https://jnanabhumi.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.697Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 17,
+      "maxAge": 35,
+      "gender": "any",
+      "occupation": [
+        "Student"
+      ],
+      "incomeLimit": 250000,
+      "otherCriteria": "Eligible students enrolled under Jagananna Vidya Deevena staying in government or attached hostels.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee272",
+    "name": "Jagananna Vasathi Deevena (MTF)",
+    "description": "Food, hostel, and accommodation financial assistance scheme supporting rural students staying away from home for post-matric and professional university courses.",
+    "category": "Education",
+    "state": "Andhra Pradesh",
+    "benefits": "Annual hostel boarding support of ₹10,000 for ITI students, ₹15,000 for Polytechnic students, and ₹20,000 for Degree/Engineering/University courses disbursed in two installments.",
+    "documents": [
+      "Student & Mother Aadhaar Cards",
+      "College ID Card & Hostel Admission Slip",
+      "Mother Bank Account Details",
+      "Dr. YSR Rice Card"
+    ],
+    "applicationInfo": "Sanctioned automatically alongside the Jnanabhumi Vidya Deevena admission verification at the college level.",
+    "officialSource": "https://jnanabhumi.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.701Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 18,
+      "gender": "any",
+      "occupation": [
+        "Farmer",
+        "Agricultural Labourer"
+      ],
+      "incomeLimit": 500000,
+      "otherCriteria": "Cultivating farmer with crop booked on e-Panta (e-Crop) and loan repaid within 12 months.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee275",
+    "name": "YSR Zero Interest Crop Loan (Sunna Vaddi)",
+    "description": "100% interest subvention scheme for agricultural crop loans up to ₹1,00,000 taken by small and marginal farmers who repay their loans within the prescribed one-year deadline.",
+    "category": "Agriculture",
+    "state": "Andhra Pradesh",
+    "benefits": "Complete 4% interest reimbursement credited directly into farmer crop loan accounts, effectively making farm working capital zero percent interest.",
+    "documents": [
+      "Aadhaar Card",
+      "Pattadar Passbook / CCRC Card",
+      "Crop Loan Account Passbook with Timely Repayment Seal",
+      "e-Crop Booking Acknowledgment"
+    ],
+    "applicationInfo": "Disbursed automatically through District Cooperative Central Banks (DCCB) and commercial banks following state database reconciliation.",
+    "officialSource": "https://karshak.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.705Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 18,
+      "gender": "any",
+      "occupation": [
+        "Farmer",
+        "Agricultural Labourer",
+        "Rural Artisan",
+        "Daily Wage Worker",
+        "Self-Employed / Small Business",
+        "Unemployed",
+        "Other"
+      ],
+      "incomeLimit": 180000,
+      "otherCriteria": "Rural houseless family or living in kutcha/dilapidated house in Andhra Pradesh.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee278",
+    "name": "Pradhan Mantri Awas Yojana - Gramin (PMAY-G / YSR Pedalandariki Illu)",
+    "description": "Flagship rural housing scheme granting free residential house sites and financial construction assistance to build permanent disaster-resilient pucca houses.",
+    "category": "Housing",
+    "state": "Andhra Pradesh",
+    "benefits": "₹1,80,000 direct financial subsidy for house construction with toilet, plus 90 person-days of wage support under MGNREGS and free water/electricity connections.",
+    "documents": [
+      "House Site Patta (D-Form Patta)",
+      "Aadhaar Card of Family Head",
+      "MGNREGS Job Card",
+      "Dr. YSR Rice Card",
+      "Bank Account Passbook"
+    ],
+    "applicationInfo": "Apply through the Housing Assistant at your Village Secretariat. Geo-tagging of construction phases is performed via the AP Housing mobile app.",
+    "officialSource": "https://housing.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.709Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 18,
+      "gender": "any",
+      "occupation": [
+        "Agricultural Labourer",
+        "Daily Wage Worker",
+        "Rural Artisan",
+        "Unemployed",
+        "Farmer"
+      ],
+      "otherCriteria": "Adult resident of a rural Gram Panchayat in Andhra Pradesh willing to do unskilled manual work.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee27b",
+    "name": "MGNREGS Andhra Pradesh (Rural Employment Guarantee)",
+    "description": "Legal entitlement guaranteeing at least 100 days of unskilled wage employment per financial year to every rural household whose adult members volunteer for public community works.",
+    "category": "Employment",
+    "state": "Andhra Pradesh",
+    "benefits": "Guaranteed 100 days of manual wage employment per household at notified statutory wage rates (₹300/day) credited directly to post office/bank accounts.",
+    "documents": [
+      "Aadhaar Card",
+      "MGNREGS Job Card issued by Gram Panchayat",
+      "Bank or Post Office Savings Passbook",
+      "Residential Proof"
+    ],
+    "applicationInfo": "Submit application for Job Card or work demand slip at the local Gram Panchayat or Village Secretariat (Field Assistant / Engineering Assistant).",
+    "officialSource": "https://nrega.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.713Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 18,
+      "maxAge": 60,
+      "gender": "any",
+      "occupation": [
+        "Daily Wage Worker",
+        "Self-Employed / Small Business",
+        "Rural Artisan",
+        "Other"
+      ],
+      "incomeLimit": 150000,
+      "otherCriteria": "Traditional or motorized boat crew member/owner affected by the annual 61-day fishing ban.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee27e",
+    "name": "YSR Matsyakara Bharosa",
+    "description": "Relief and financial security scheme for traditional, motorized, and mechanized boat fishermen during the marine fishing ban period, along with subsidized diesel and accidental insurance.",
+    "category": "Financial Assistance",
+    "state": "Andhra Pradesh",
+    "benefits": "₹10,000 cash relief during the marine fishing ban period (April 15 to June 14), enhanced diesel subsidy of ₹9 per litre, and ₹10,00,000 accidental death insurance.",
+    "documents": [
+      "Aadhaar Card",
+      "Fishermen Biometric Card / Registration ID",
+      "Boat Registration Certificate (for boat owners)",
+      "Bank Account Passbook",
+      "Dr. YSR Rice Card"
+    ],
+    "applicationInfo": "Apply via the Fisheries Development Officer (FDO) at Coastal Village Secretariats or district fisheries offices.",
+    "officialSource": "https://fisheries.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.716Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 45,
+      "maxAge": 60,
+      "gender": "female",
+      "occupation": [
+        "Homemaker",
+        "Self-Employed / Small Business",
+        "Agricultural Labourer",
+        "Rural Artisan",
+        "Daily Wage Worker"
+      ],
+      "incomeLimit": 144000,
+      "otherCriteria": "Women belonging to Kapu, Balija, Telaga, or Ontari communities holding valid MeeSeva caste certification.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee281",
+    "name": "YSR Kapu Nestham",
+    "description": "Targeted economic welfare program for women aged 45 to 60 years from Kapu, Balija, Telaga, and Ontari communities to boost household income and micro-trade activities.",
+    "category": "Women Empowerment",
+    "state": "Andhra Pradesh",
+    "benefits": "₹15,000 per annum for five consecutive years (total ₹75,000) deposited directly into beneficiary bank accounts through DBT.",
+    "documents": [
+      "Aadhaar Card",
+      "Integrated Caste Certificate (Kapu/Balija/Telaga/Ontari)",
+      "MeeSeva Income Certificate",
+      "Proof of Age (Birth Certificate / Voter ID)",
+      "Bank Account Passbook"
+    ],
+    "applicationInfo": "Enroll at your local Village/Ward Secretariat through the Welfare and Education Assistant during the Navasakam beneficiary verification.",
+    "officialSource": "https://navasakam.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.719Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 18,
+      "gender": "any",
+      "occupation": [
+        "Self-Employed / Small Business",
+        "Daily Wage Worker",
+        "Other"
+      ],
+      "incomeLimit": 200000,
+      "otherCriteria": "Must possess a valid commercial driving licence and own an auto-rickshaw, taxi, or maxi-cab.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee284",
+    "name": "YSR Vahana Mitra",
+    "description": "Annual financial support scheme for self-employed auto-rickshaw, taxi, and maxi-cab driver-owners in Andhra Pradesh to meet statutory vehicle fitness and operating costs.",
+    "category": "Financial Assistance",
+    "state": "Andhra Pradesh",
+    "benefits": "₹10,000 annual direct cash transfer credited before the festive season to cover vehicle insurance, fitness certificate renewal, and preventive maintenance.",
+    "documents": [
+      "Aadhaar Card",
+      "Commercial Driving Licence",
+      "Vehicle Registration Certificate (RC in applicant name)",
+      "Vehicle Fitness Certificate & Valid Pollution Certificate",
+      "Bank Account Passbook"
+    ],
+    "applicationInfo": "Submit application online through the AP Transport Department portal (https://aptransport.org) or at the Village/Ward Secretariat.",
+    "officialSource": "https://aptransport.org",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.723Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 18,
+      "gender": "any",
+      "occupation": [
+        "Rural Artisan",
+        "Self-Employed / Small Business",
+        "Daily Wage Worker"
+      ],
+      "incomeLimit": 150000,
+      "otherCriteria": "Handloom weaver family owning a working handloom and registered with the Handloom Department or Primary Weavers Cooperative Society.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee287",
+    "name": "YSR Netanna Nestham",
+    "description": "Financial security and loom modernization assistance for handloom weaver families owning working pit looms or frame looms across traditional weaving clusters of Andhra Pradesh.",
+    "category": "Rural Development",
+    "state": "Andhra Pradesh",
+    "benefits": "₹24,000 per year directly credited into the weaver's bank account to purchase high-count yarn, modern jacquards, and upgrade loom equipment.",
+    "documents": [
+      "Aadhaar Card of Weaver",
+      "Handloom Department / Cooperative Society Registration ID",
+      "Bank Account Passbook",
+      "Dr. YSR Rice Card"
+    ],
+    "applicationInfo": "Inspected physically by the Assistant Director of Handlooms & Textiles through Village Secretariat ward surveys.",
+    "officialSource": "https://navasakam.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.726Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 18,
+      "gender": "any",
+      "occupation": [
+        "Farmer",
+        "Agricultural Labourer"
+      ],
+      "otherCriteria": "Farmer cultivating notified crops digitally booked under the e-Crop (e-Panta) system in Andhra Pradesh.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee28a",
+    "name": "AP Free Crop Insurance (YSR Uchitha Panta Bima)",
+    "description": "Comprehensive universal crop insurance program where the Andhra Pradesh Government bears the complete 100% premium share on behalf of all cultivating farmers for notified crops.",
+    "category": "Agriculture",
+    "state": "Andhra Pradesh",
+    "benefits": "Full claim compensation for localized natural calamities, mid-season adversity, and yield loss directly settled without any premium burden on the farmer.",
+    "documents": [
+      "e-Crop Booking (e-Panta) Acknowledgment",
+      "Aadhaar Card linked to NPCI",
+      "Pattadar Passbook / CCRC Card",
+      "Bank Account Details"
+    ],
+    "applicationInfo": "Zero application process — enrollment is completely automated through the seasonal e-Crop verification performed at Rythu Bharosa Kendrams (RBKs).",
+    "officialSource": "https://karshak.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.730Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 21,
+      "maxAge": 35,
+      "gender": "any",
+      "occupation": [
+        "Student",
+        "Self-Employed / Small Business",
+        "Other"
+      ],
+      "incomeLimit": 250000,
+      "educationLevel": "Graduate",
+      "otherCriteria": "Law graduate (LLB/BL) registered with the Bar Council of Andhra Pradesh with less than 3 years of bar practice.",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee28d",
+    "name": "YSR Law Nestham",
+    "description": "Professional sustenance allowance for young law graduates enrolling at the Bar Council of Andhra Pradesh to support them during their initial formative years of legal practice.",
+    "category": "Employment",
+    "state": "Andhra Pradesh",
+    "benefits": "Monthly financial stipend of ₹5,000 disbursed directly into the junior advocate's bank account for up to three years of active junior advocacy.",
+    "documents": [
+      "Aadhaar Card",
+      "Law Degree Certificate (LLB / BL)",
+      "Bar Council of Andhra Pradesh Enrollment Certificate",
+      "Senior Advocate Certificate of Active Practice (with 15+ years experience)",
+      "Bank Account Passbook"
+    ],
+    "applicationInfo": "Apply online on the AP Law Department portal (https://aplawdepartment.gov.in) with digital verification at Village/Ward Secretariats.",
+    "officialSource": "https://aplawdepartment.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.734Z",
+    "__v": 0
+  },
+  {
+    "eligibilityRules": {
+      "minAge": 45,
+      "maxAge": 60,
+      "gender": "female",
+      "occupation": [
+        "Homemaker",
+        "Self-Employed / Small Business",
+        "Agricultural Labourer",
+        "Rural Artisan",
+        "Daily Wage Worker"
+      ],
+      "incomeLimit": 144000,
+      "otherCriteria": "Poor women aged 45 to 60 from Economically Backward Classes (EBC) (Reddy, Kamma, Brahmin, Arya Vysya, Kshatriya, etc.).",
+      "districts": []
+    },
+    "_id": "6ab2523ebcc7f0100a1ee290",
+    "name": "YSR EBC Nestham",
+    "description": "Social welfare initiative extending direct financial aid to economically backward women aged 45 to 60 years from upper caste communities who are not covered under SC/ST/BC/Kapu/Minority schemes.",
+    "category": "Women Empowerment",
+    "state": "Andhra Pradesh",
+    "benefits": "₹15,000 per year for three years (total ₹45,000) deposited directly into beneficiary bank accounts to establish micro-business and livelihood units.",
+    "documents": [
+      "Aadhaar Card",
+      "MeeSeva EBC / Income Certificate",
+      "Date of Birth Proof (Birth Certificate / Voter ID)",
+      "Dr. YSR Rice Card",
+      "Bank Account Passbook"
+    ],
+    "applicationInfo": "Submit application at the Village/Ward Secretariat with preliminary verification by the Welfare and Education Assistant.",
+    "officialSource": "https://navasakam.ap.gov.in",
+    "active": true,
+    "isDemoData": false,
+    "createdAt": "2026-09-22T10:02:38.738Z",
+    "__v": 0
+  }
+]
